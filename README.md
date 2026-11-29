@@ -41,5 +41,5 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Status-Open%20for%20Work-58A6FF?style=for-the-badge&logo=github" alt="status" />
-  <img src="https://img.shields.io/badge/Discord-zpllo-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="discord" />
+  <img src="https://img.shields.io/badge/Discord-ypllo-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="discord" />
 </p>
